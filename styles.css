@@ -1,0 +1,139 @@
+/* Base CSS variables */
+:root {
+  --bg: #f8f9fa;
+  --text: #212529;
+  --muted: #6c757d;
+  --primary: #0d6efd;
+  --success: #198754;
+  --danger: #dc3545;
+  --card-bg: #ffffff;
+  --border: #e9ecef;
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Global resets and typography */
+* {
+  box-sizing: border-box;
+}
+html, body {
+  height: 100%;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Cards */
+.card {
+  border: 1px solid var(--border);
+  background: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+
+/* Forms */
+label.form-label {
+  font-weight: 500;
+}
+.form-control {
+  padding: 0.6rem 0.9rem;
+}
+
+/* Buttons */
+.btn {
+  padding: 0.6rem 1rem;
+  font-weight: 500;
+}
+.btn-sm {
+  padding: 0.5rem .4rem;
+  font-weight: 500;
+}
+
+/* Tables */
+table{
+  overflow: scroll;
+  width: 100%;
+  font-size: 14px;
+}
+.table {
+  margin-bottom: 0;
+}
+.table thead th {
+  white-space: nowrap;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
+
+/* Layout helpers */
+.vh-100 {
+  min-height: 100vh;
+}
+
+.table-responsive {
+  border-radius: 0.75rem;
+}
+
+/* Header area in list page */
+.role p {
+  margin: 0;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+}
+
+/* Links */
+a.text-decoration-none:hover {
+  text-decoration: underline !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    border-radius: 0.75rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .d-flex.justify-content-between.align-items-center.mb-3 {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: stretch !important;
+  }
+
+  h3.text-center, h3.mb-0 {
+    font-size: 1.25rem;
+  }
+
+  .table-responsive {
+    box-shadow: var(--shadow);
+  }
+}
+
+/* Utility badges */
+.text-success {
+  color: var(--success) !important;
+}
+
+/* Action buttons inside table on small screens */
+@media (max-width: 480px) {
+  td .btn {
+    padding: 0.4rem 0.6rem;
+  }
+}
+
+
+.read-buttons{
+  display: flex;
+  gap: 20px;
+
+}
